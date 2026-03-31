@@ -1,0 +1,299 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #fff0f5, #ffe4ec);
+    color: #444;
+}
+
+nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #ff6f91;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff6f91;
+}
+
+.hero-content {
+    position: relative;
+    width: 100%;
+}
+
+.hero-img {
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    margin-bottom: 20px;
+}
+
+.hero-text .btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #ff9bb3;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-text .btn:hover {
+    background: #ff6f91;
+    transform: translateY(-3px);
+}
+
+.hero-gif {
+    width: 100%;
+    height: 100vh; 
+    background: url("Angel gif.gif") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.characters-container {
+    text-align: center;
+    color: #fff;
+}
+
+.character-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #ff6f91;
+}
+
+.characters-row {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.character {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+
+.char-img {
+    width: 225px;
+    height: 300px;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.char-img:hover {
+    transform: scale(1.05);
+}
+
+.char-img.mahiru { background-image: url("Mahiru.jpg"); }
+.char-img.amane { background-image: url("Amane.jpg"); }
+.char-img.itsuki { background-image: url("Itsuki.jpg"); }
+.char-img.chitose { background-image: url("Chitose.jpg"); }
+
+.char-name {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    text-align: center;
+    background: rgba(0,0,0,0.5);
+    color: #fff;
+    font-weight: 600;
+    padding: 5px 10px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+.content {
+    padding: 50px;
+    text-align: center;
+}
+
+.content h1 {
+    color: #ff6f91;
+    margin-bottom: 20px;
+}
+
+.box {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.box div {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.box div:hover {
+    transform: translateY(-5px);
+}
+
+.works {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.works-text h1 {
+    color: #ff6f91;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.works-text p {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.gallery .albums {
+    display: flex;  
+    justify-content: center;  
+    gap: 25px;
+    flex-wrap: wrap;        
+}
+
+.lover, .reputation, .showgirl {
+    width: 225px;          
+    height: 300px;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s;
+}
+
+.lover:hover, .reputation:hover, .showgirl:hover {
+    transform: scale(1.05);
+}
+
+.lover { background-image: url("Angel2.jpg"); }
+.reputation { background-image: url("Angel4.jpg"); }
+.showgirl { background-image: url("Angel5.jpg"); }
+
+.about { padding: 50px; }
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.about-text h2 { color: #ff6f91; }
+
+.about-image img {
+    width: 300px;
+    border-radius: 20px;
+}
+
+.contact { padding: 50px; text-align: center; }
+
+form input, form textarea {
+    width: 80%;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+form button {
+    background: #ff9bb3;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+form button:hover { background: #ff6f91; }
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ffd6e0;
+}
+
+footer a {
+    color: #ff6f91;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #ff9bb3;
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    .box { flex-direction: column; align-items: center; }
+    .about-container { flex-direction: column; }
+    .hero-text h1 { font-size: 36px; }
+    .hero-text .btn { padding: 10px 20px; }
+    .characters-row { flex-direction: column; }
+}
